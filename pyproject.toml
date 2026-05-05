@@ -1,0 +1,11 @@
+[project]
+name = "snippy"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "faster-whisper>=1.1.1",
+    "yt-dlp>=2025.3.31",
+]
