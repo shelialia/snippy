@@ -1,5 +1,0 @@
-faster-whisper>=1.1.1
-python-dotenv>=1.2.2
-requests>=2.32.0
-yt-dlp>=2025.3.31
-youtube-transcript-api>=1.0.3
