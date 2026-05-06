@@ -7,5 +7,7 @@ requires-python = ">=3.13"
 dependencies = [
     "dotenv>=0.9.9",
     "faster-whisper>=1.1.1",
+    "requests>=2.32.0",
     "yt-dlp>=2025.3.31",
+    "youtube-transcript-api>=1.0.3",
 ]
